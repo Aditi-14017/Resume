@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aditi Singh – My Resume</title>
+  <style>
+    :root {
+      --accent: #0f766e;
+      --text: #0f172a;
+      --muted: #334155;
+      --line: #e2e8f0;
+    }
+
+    body {
+      margin: 0;
+      font: 15px/1.5 system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+      color: var(--text);
+      background: #fff;
+    }
+    .page {
+      max-width: 900px;
+      margin: 24px auto;
+      padding: 28px 32px;
+      box-shadow: 0 2px 8px rgba(0,0,0,.06);
+      border-radius: 16px;
+      border: 1px solid var(--line);
+      background: #fff;
+    }
+
+    header {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 16px;
+      align-items: center;
+      border-bottom: 2px solid var(--line);
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: .2px;
+    }
+    .role {
+      color: var(--muted);
+      margin-top: 2px;
+      font-weight: 600;
+    }
+    .contact {
+      text-align: right;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .contact a { color: inherit; text-decoration: none; }
+    .contact a:hover { text-decoration: underline; }
+
+    section { margin: 18px 0; }
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 12px;
+      color: var(--accent);
+      margin: 6px 0 8px;
+    }
+    .section-title::before {
+      content: "";
+      width: 18px; height: 2px; background: var(--accent);
+    }
+
+    ul { padding-left: 18px; margin: 6px 0; }
+    li { margin: 4px 0; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 2.2fr 1fr;
+      gap: 24px;
+    }
+
+    .item { margin-bottom: 12px; }
+    .item h3 { margin: 0; font-size: 16px; }
+    .meta { color: var(--muted); font-size: 13px; }
+
+    .pill { display: inline-block; border: 1px solid var(--line); padding: 4px 8px; border-radius: 999px; margin: 4px 6px 0 0; font-size: 13px; }
+
+    @page { margin: 14mm; size: A4; }
+    @media print {
+      body { background: none; }
+      .page { box-shadow: none; border: none; margin: 0; padding: 0; border-radius: 0; }
+      a { color: black; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page" role="document">
+    <header>
+      <div>
+        <h1>Aditi Singh</h1>
+        <div class="role">B.Tech Student – Information Technology</div>
+      </div>
+      <div class="contact">
+        <div><a href="mailto:aditisingh14017@gmail.com">aditisingh14017@gmail.com</a> • +91-8090944677</div>
+        <div><a href="https://github.com/yourhandle">github.com/yourhandle</a> • <a href="https://www.linkedin.com/in/yourhandle">linkedin.com/in/yourhandle</a></div>
+        <div>City, State, IN</div>
+      </div>
+    </header>
+
+    <section aria-labelledby="summary">
+      <div class="section-title" id="summary">Summary</div>
+      <p>Enthusiastic Information Technology student pursuing B.Tech with a strong foundation in web development. Passionate about building projects, learning new technologies, and applying theoretical knowledge in practical scenarios.</p>
+    </section>
+
+    <div class="grid">
+      <div>
+        <section aria-labelledby="projects">
+          <div class="section-title" id="projects">Projects</div>
+          <div class="item">
+            <h3>Portfolio Website</h3>
+            <div class="meta">HTML • CSS • JavaScript</div>
+            <ul>
+              <li>Developed a responsive personal portfolio showcasing skills and academic projects.</li>
+              <li>Deployed online with a clean and simple design.</li>
+            </ul>
+          </div>
+          <div class="item">
+            <h3>Task Tracker</h3>
+            <div class="meta">HTML • CSS • Vanilla JS</div>
+            <ul>
+              <li>Created a simple to-do list web app with local storage support.</li>
+              <li>Practiced DOM manipulation and event handling.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <aside>
+        <section aria-labelledby="skills">
+          <div class="section-title" id="skills">Skills</div>
+          <div>
+            <span class="pill">HTML</span>
+            <span class="pill">python</span>
+            <span class="pill">c++</span>
+            <span class="pill">Git & GitHub</span>
+            <span class="pill">C Programming</span>
+          </div>
+        </section>
+
+        <section aria-labelledby="education">
+          <div class="section-title" id="education">Education</div>
+          <div class="item">
+            <h3>B.Tech in Information Technology</h3>
+            <div class="meta">Shree Ramswaroop Memorial College of Engineering and Management</div>
+          </div>
+        </section>
+
+        <section aria-labelledby="extras">
+          <div class="section-title" id="extras">Languages & Interests</div>
+          <ul>
+            <li>Languages: English, Hindi</li>
+            <li>Interests: Web design, open-source, coding challenges</li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
